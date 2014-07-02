@@ -18,9 +18,10 @@ After the IccTA's running environment is finishing, some configurations need to 
 In detail, the following modifications are needed.
 
 For Epicc
-* iccProvider/epicc/runEpicc.sh, where you can customise the database's HOST, NAME, USERNAME and PASSWORD as well as the ANDROID_JARS
+* iccProvider/epicc/runEpicc.sh, where you can customise the database's HOST, NAME, USERNAME and PASSWORD as well as the ANDROID_JARS.
 
 For IccTA
+* res/jdbc.xml, where you need to customise the information of your database.
 
 # Launch IccTA
 

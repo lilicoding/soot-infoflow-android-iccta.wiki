@@ -24,11 +24,11 @@ For IccTA
 * res/jdbc.xml, where you need to customise the information of your database.
 
 For Database
-Since we use database to store all the intermediate information, e.g., the ICC links, the database needs to be configured before launching IccTA.
+* Since we use database to store all the intermediate information, e.g., the ICC links, the database needs to be configured before launching IccTA.
 We have provided a MYSQL scheme for quickly database setup. The scheme file is located in the res directory.
 Users can following the next two steps to ready the database.
-* create a database: ====>mysql -uusername -ppassword; create database icc_test; exit;
-* import the scheme: ====>mysql -uusername -ppassword icc_test < res/schema;
+1) create a database: ====>mysql -uusername -ppassword; create database icc_test; exit;
+2) import the scheme: ====>mysql -uusername -ppassword icc_test < res/schema;
 
 # Launch IccTA
 

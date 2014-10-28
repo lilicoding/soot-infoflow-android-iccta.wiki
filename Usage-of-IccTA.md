@@ -15,8 +15,8 @@ The easiest way (or best practice) of running IccTA is to import all the above p
 Besides, IccTA is also relied on database because it uses database to store all the intermediate information, e.g., the ICC links, the database needs to be configured before launching IccTA.
 We have provided a MYSQL scheme for quickly database setup. The scheme file is located in the res directory.
 Users can following the next two steps to ready the database.
-1) create a database: ====>mysql -uusername -ppassword; create database icc_test; exit;
-2) import the scheme: ====>mysql -uusername -ppassword icc_test < res/schema;
+1) create a database: mysql -uusername -ppassword -e 'create database db_name';
+2) import the scheme: mysql -uusername -ppassword db_name < res/schema;
 
 # Customise configurations.
 

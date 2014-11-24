@@ -10,8 +10,10 @@ More specifically, to launch IccTA, the following components are needed.
 * soot-infoflow-android-iccta: https://github.com/lilicoding/soot-infoflow-android-iccta.git
 * Epicc: included in the IccTA project under the directory of soot-infoflow-android-iccta/iccProvider/epicc
 
-The easiest way (or best practice) of running IccTA is to import all the above projects into Eclipse. The next figure shows the result of importing all the necessary projects.
+The easiest way (or best practice) of running IccTA is to import all the above projects into Eclipse. The next figure shows how it looks like after importing all necessary projects into eclipse.
 [[images/eclipse_projects.png]]
+Notice that users should explicitly set Java build path for soot-infoflow-android-iccta, the result should look like the next figure.
+[[images/build_path.png]]
 
 Besides, IccTA is also relied on database because it uses database to store all the intermediate information, e.g., the ICC links, the database needs to be configured before launching IccTA.
 We have provided a MYSQL scheme for quickly database setup. The scheme file is located in the res directory.
@@ -35,8 +37,11 @@ For IccTA
 After you have downloaded and/or built all required components, you can run IccTA:
 
 ```
+# First, launching Epicc to build ICC links for an Android application.
 ./runEpicc.sh $path_of_apk
 
+# Then, running IccTA for the above application whose ICC links have been extracted in the first step.
+# The entry-point (main method) of IccTA is implemented in class soot.jimple.infoflow.android.iccta.TestApps.Test
 java -jar IccTA.jar -apkPath ~/github/DroidBench/apk/InterCompCommunication_startActivity1/InterCompCommunication_startActivity1.apk  -androidJars ~/github/android-platforms -iccProvider epicc -enableDB -intentMatchLevel 3
 ``` 
 

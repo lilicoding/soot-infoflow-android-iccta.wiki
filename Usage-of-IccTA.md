@@ -43,7 +43,8 @@ After you have downloaded and/or built all required components, you can run IccT
 # First, launching Epicc to build ICC links for an Android application.
 ./runEpicc.sh $path_of_apk
 
-# Then, running IccTA for the above application whose ICC links have been extracted in the first step.
+# Then, running IccTA for the above application. 
+# Note that IccTA is based on the ICC links extracted by Epicc to perform inter-component analysis.
 # The entry-point (main method) of IccTA is implemented in class soot.jimple.infoflow.android.iccta.TestApps.Test
 java -jar IccTA.jar -apkPath ~/github/DroidBench/apk/InterCompCommunication_startActivity1/InterCompCommunication_startActivity1.apk  -androidJars ~/github/android-platforms -iccProvider epicc -enableDB -intentMatchLevel 3
 ``` 

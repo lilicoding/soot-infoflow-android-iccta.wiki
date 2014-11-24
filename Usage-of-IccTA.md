@@ -11,8 +11,11 @@ More specifically, to launch IccTA, the following components are needed.
 * Epicc: included in the IccTA project under the directory of soot-infoflow-android-iccta/iccProvider/epicc
 
 The easiest way (or best practice) of running IccTA is to import all the above projects into Eclipse. The next figure shows how it looks like after importing all necessary projects into eclipse.
+
 [[images/eclipse_projects.png]]
+
 Notice that users should explicitly set Java build path for soot-infoflow-android-iccta, the result should look like the next figure.
+
 [[images/build_path.png]]
 
 Besides, IccTA is also relied on database because it uses database to store all the intermediate information, e.g., the ICC links, the database needs to be configured before launching IccTA.

@@ -12,6 +12,8 @@ More specifically, to launch IccTA, the following components are needed.
 
 The easiest way (or best practice) of running IccTA is to import all the above projects into Eclipse.
 
+
+
 Besides, IccTA is also relied on database because it uses database to store all the intermediate information, e.g., the ICC links, the database needs to be configured before launching IccTA.
 We have provided a MYSQL scheme for quickly database setup. The scheme file is located in the res directory.
 Users can following the next two steps to ready the database.

@@ -27,6 +27,9 @@ Users can following the next two steps to ready the database.
 2) import the scheme: mysql -uusername -ppassword db_name < res/schema;
 ```
 
+After configuring the database, users can check the database tables like the below figure.
+[[images/mysql_tables.png]]
+
 # Customise configurations.
 
 After the IccTA's running environment is finishing, some configurations need to be customised before launch IccTA.

@@ -37,6 +37,7 @@ In detail, the following modifications are needed.
 
 For Epicc
 * iccProvider/epicc/runEpicc.sh, where you can customise the database's HOST, NAME, USERNAME and PASSWORD as well as the ANDROID_JARS.
+* Create a directory called output_iccta. Otherwise, you will get a exception: java.io.FileNotFoundException: output_iccta/[filename].csv (No such file or directory), however, this will not influence the analysis results of Epicc.
 
 For IccTA
 * res/jdbc.xml, where you need to customise the information of your database.

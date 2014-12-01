@@ -23,20 +23,19 @@ Test case: InterAppCommunication_sendBroadcast1 of DroidBench.
 java -jar IccTA.jar -apkPath lu.uni.serval.iac_sendbroadcast1_source-ac-lu.uni.serval.iac_sendbroadcast1_sink.apk -androidJars /Users/li.li/Project/github/android-platforms -iccProvider epicc -intentMatchLevel 3 -enableDB
 ```
 
-Finally, IccTA will yield the next result.
-```
-The sink staticinvoke <android.util.Log: int i(java.lang.String,java.lang.String)>("DroidBench", $r3) in method <lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: void onReceive(android.content.Context,android.content.Intent)> was called with values from the following sources:
-$r3 = virtualinvoke $r5.<android.telephony.TelephonyManager: java.lang.String getDeviceId()>() on line 17 in method <lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
+Finally, IccTA will yield the next result: The sink staticinvoke <android.util.Log: int i(java.lang.String,java.lang.String)>("DroidBench", $r3) in method <lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: void onReceive(android.content.Context,android.content.Intent)> was called with values from the following sources:
+$r3 = virtualinvoke $r5.<android.telephony.TelephonyManager: java.lang.String getDeviceId()>() on line 17 in method <lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>.
 
+```
 on Path: 
--> <lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
-    -> $r3 = virtualinvoke $r5.<android.telephony.TelephonyManager: java.lang.String getDeviceId()>()
--> <lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
-    -> virtualinvoke $r2.<android.content.Intent: android.content.Intent putExtra(java.lang.String,java.lang.String)>("DroidBench", $r3)
--> <lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
-    -> staticinvoke <IpcSC: void redirector0(android.content.Intent)>($r2)
--> <IpcSC: void redirector0(android.content.Intent)>
-    -> specialinvoke $r1.<lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: void <init>(android.content.Intent)>($r0)
+<lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
+-> $r3 = virtualinvoke $r5.<android.telephony.TelephonyManager: java.lang.String getDeviceId()>()
+<lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
+-> virtualinvoke $r2.<android.content.Intent: android.content.Intent putExtra(java.lang.String,java.lang.String)>("DroidBench", $r3)
+<lu.uni.serval.iac_sendbroadcast1_source.OutFlowActivity: void onCreate(android.os.Bundle)>
+-> staticinvoke <IpcSC: void redirector0(android.content.Intent)>($r2)
+<IpcSC: void redirector0(android.content.Intent)>
+-> specialinvoke $r1.<lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: void <init>(android.content.Intent)>($r0)
 <lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: void <init>(android.content.Intent)>
 -> <lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: android.content.Intent intent_for_ipc> = $r1
 <lu.uni.serval.iac_sendbroadcast1_sink.InFlowReceiver: void dummyMainMethod()>

@@ -5,8 +5,8 @@ More specifically, to launch IccTA, the following components are needed.
 * Jasmin: https://github.com/Sable/jasmin
 * Heros: https://github.com/Sable/heros
 * Soot: https://github.com/Sable/soot
-* soot-infoflow: https://github.com/lilicoding/soot-infoflow
-* soot-infoflow-android: https://github.com/lilicoding/soot-infoflow-android
+* soot-infoflow: https://github.com/secure-software-engineering/soot-infoflow.git
+* soot-infoflow-android: https://github.com/secure-software-engineering/soot-infoflow-android.git
 * soot-infoflow-android-iccta: https://github.com/lilicoding/soot-infoflow-android-iccta.git
 * Epicc: included in the IccTA project under the directory of soot-infoflow-android-iccta/iccProvider/epicc
 
@@ -70,3 +70,4 @@ Usage: java -jar IccTA.jar -apkPath path_to_apk_file -androidJar path_to_android
 * -nocallbacks Disables the emulation of Android callbacks (button clicks, GPS location changes, etc.) This option reduces the runtime, but may miss some leaks
 * -nopaths Just shows which sources are connected to which sinks, but does not reconstruct exact propagation paths. Note that this option does not affect precision. It just disables the additional path processing
 * -nostatic Disables tracking static fields. Makes the analysis faster, but may also miss some leaks
+* -pathalgo Specifies the path reconstruction algorithm to be used. There are the following possibilities: 1) "sourcesonly" just shows which sources are connected to which sinks, but does not reconstruct exact propagation paths. This path algorithm is context-insensitive by construction, but also the fastest algorithm. 2) "contextinsensitive" shows the complete propagation path from source to sink and is context-insensitive. 3) "contextsensitive" shows the complete propagation path from source to sink and is fully context-sensitive. It is the most precise, but also the slowest and most memory-demanding algorithm.

@@ -1,4 +1,4 @@
-Now, you can use IC3, a more sophisticated tool, to build ICC links before launching IccTA. More information about IC3 can be found [website](http://siis.cse.psu.edu/ic3/) and [github](https://github.com/siis/ic3).
+Now, you can use IC3 (under iccProvider directory), a more sophisticated tool, to build ICC links before launching IccTA. More information about IC3 can be found [website](http://siis.cse.psu.edu/ic3/) and [github](https://github.com/siis/ic3).
 If you encounter any problems of IC3, you can submit them to the [issue tracker for IC3](https://github.com/siis/ic3/issues).
 
 

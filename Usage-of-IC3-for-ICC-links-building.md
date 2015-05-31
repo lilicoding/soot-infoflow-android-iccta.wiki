@@ -1,4 +1,4 @@
-Now, you can use IC3, a more sophisticated tool, to build ICC links before launching IccTA. More information about IC3 can be found [here](http://siis.cse.psu.edu/ic3/) and [here](https://github.com/siis/ic3).
+Now, you can use IC3, a more sophisticated tool, to build ICC links before launching IccTA. More information about IC3 can be found [website](http://siis.cse.psu.edu/ic3/) and [github](https://github.com/siis/ic3).
 If you encounter any problems of IC3, you can submit them to the [issue tracker for IC3](https://github.com/siis/ic3/issues).
 
 
@@ -6,7 +6,8 @@ The usage of IC3 (as same as Epicc):
 * Setup database environment.
 ```
 1) create a database: mysql -uusername -ppassword -e 'create database db_name';
-2) import the scheme: mysql -uusername -ppassword cc < res/schema;    //currently the data name is recommended to be 'cc'.
+//currently the data name is recommended to be 'cc'.
+2) import the scheme: mysql -uusername -ppassword cc < res/schema;    
 ```
 
 * Setup IC3's configuration, the cc.properties, mainly you need to at least customise your DB username and password.

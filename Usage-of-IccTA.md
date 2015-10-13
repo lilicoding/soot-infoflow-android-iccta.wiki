@@ -39,6 +39,8 @@ For Epicc
 * iccProvider/epicc/runEpicc.sh, where you can customise the database's HOST, NAME, USERNAME and PASSWORD as well as the ANDROID_JARS.
 * Create a directory called "output_iccta" in your working directory. Otherwise, you will get a exception: java.io.FileNotFoundException: output_iccta/[filename].csv (No such file or directory), however, this will not influence the analysis results of Epicc.
 
+I strongly recommend you to use [IC3](https://github.com/lilicoding/soot-infoflow-android-iccta/wiki/Usage-of-IC3) to replace Epicc in your experiments.
+
 For IccTA
 * res/jdbc.xml, where you need to customise the information of your database.
 

@@ -18,6 +18,7 @@ The usage of IC3 (as same as Epicc):
 ```
 
 * Launch IccTA.
+
 ~~// This time, please give value 'ic3' to -iccProvider of IccTA.~~
 ~~java -Xmx8192m -jar IccTA.jar -apkPath $APP -androidJars $ANDROID_JARS -iccProvider ic3 -intentMatchLevel 3~~
 ```

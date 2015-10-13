@@ -5,8 +5,8 @@ More specifically, to launch IccTA, the following components are needed.
 * Jasmin: https://github.com/Sable/jasmin
 * Heros: https://github.com/Sable/heros
 * Soot: https://github.com/Sable/soot
-* soot-infoflow: https://github.com/secure-software-engineering/soot-infoflow.git
-* soot-infoflow-android: https://github.com/secure-software-engineering/soot-infoflow-android.git
+* soot-infoflow: https://github.com/lilicoding/soot-infoflow.git
+* soot-infoflow-android: https://github.com/lilicoding/soot-infoflow-android.git
 * soot-infoflow-android-iccta: https://github.com/lilicoding/soot-infoflow-android-iccta.git
 * Epicc: included in the IccTA project under the directory of soot-infoflow-android-iccta/iccProvider/epicc
 
@@ -32,7 +32,7 @@ After configuring the database, users can check the database tables like the bel
 
 # Customise configurations.
 
-After the IccTA's running environment is finishing, some configurations need to be customised before launch IccTA.
+When the preparation of IccTA's running environment is finishing, some configurations need to be customised before launch IccTA.
 In detail, the following modifications are needed.
 
 For Epicc
@@ -53,11 +53,11 @@ After you have downloaded and/or built all required components, you can run IccT
 # Then, running IccTA for the above application. 
 # Note that IccTA is based on the ICC links extracted by Epicc to perform inter-component analysis.
 # The entry-point (main method) of IccTA is implemented in class soot.jimple.infoflow.android.iccta.TestApps.Test
-java -jar IccTA.jar -apkPath ~/github/DroidBench/apk/InterCompCommunication_startActivity1/InterCompCommunication_startActivity1.apk  -androidJars ~/github/android-platforms -iccProvider epicc -enableDB -intentMatchLevel 3
+java -jar IccTA.jar ~/github/DroidBench/apk/InterCompCommunication_startActivity1/InterCompCommunication_startActivity1.apk  ~/github/android-platforms
 ``` 
 
 The more details are listed below.
-Usage: java -jar IccTA.jar -apkPath path_to_apk_file -androidJar path_to_android_jar -iccProvider path_to_icc_provider [-help] [-db] [all_params_of_FlowDroid]
+Usage: java -jar IccTA.jar path_to_apk_file path_to_android_jar [all_params_of_FlowDroid]
 
 * -aliasflowins This option makes the alias search flow-insensitive and may generate more false positives, but on the other hand can greatly reduce runtime for large applications
 * -androidJars <androidJars> Spedivy the android jars, e.g., the dir of android-platforms usually used by Soot

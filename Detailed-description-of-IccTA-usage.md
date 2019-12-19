@@ -2,6 +2,12 @@ Author: [Jordan Samhi](https://github.com/JordanSamhi)
 
 This description concerns the usage of IccTA with [Dare](https://github.com/dare-android/platform_dalvik/) ([homepage](http://siis.cse.psu.edu/dare/)) and [IC3](https://github.com/siis/ic3) ([homepage](http://siis.cse.psu.edu/ic3/)) with up-to-date and pre-built tools.
 
+## PRE-REQUISITES
+
+Prior to execute these scripts, one has to have a working mysql server and the client. Also one has to have a user of the database able to create a database and importing a schema in this database.
+
+Also, the tools executed in these scripts are Java tools using soot, hence one has to use Java 8 as the default JRE. Or one can just modify the script and change the `java` instruction by the path to a Java 8 executable.
+
 # Preparation of the environment
 
 One has to know that IC3 and IccTA rely on a database to store the results of ICC links, methods, etc.

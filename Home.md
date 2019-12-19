@@ -12,4 +12,4 @@ Currently, the next pages are available.
 Many users have had problems using IccTA due to the difficulty of its usage.
 That is why an easy procedure has been proposed with up-to-date and pre-built tools to facilitate the use of IccTA.
 Prioritize the usage of this tutorial:
-* [Detailed description of IccTA usage](https://github.com/lilicoding/soot-infoflow-android-iccta/wiki/Detailed-description-on-the-use-of-IccTA)
+* [Detailed description of IccTA usage](https://github.com/lilicoding/soot-infoflow-android-iccta/wiki/Detailed-description-of-IccTA-usage)

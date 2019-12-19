@@ -2,6 +2,8 @@ Author: [Jordan Samhi](https://github.com/JordanSamhi)
 
 This description concerns the usage of IccTA with [Dare](https://github.com/dare-android/platform_dalvik/) ([homepage](http://siis.cse.psu.edu/dare/)) and [IC3](https://github.com/siis/ic3) ([homepage](http://siis.cse.psu.edu/ic3/)) with up-to-date and pre-built tools.
 
+:warning: A configuration-free version is available [here](https://github.com/lilicoding/soot-infoflow-android-iccta/wiki/Configuration%E2%80%93free-usage-of-IccTA).
+
 ## PRE-REQUISITES
 
 Prior to execute these scripts, one has to have a working mysql server and the client. Also one has to have a user of the database able to create a database and importing a schema in this database.

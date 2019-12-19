@@ -7,7 +7,7 @@ Currently, the next pages are available.
 * [Using IC3 to replace Epicc](https://github.com/lilicoding/soot-infoflow-android-iccta/wiki/Usage-of-IC3)
 
 
-UPDATE 12-2019:
+:warning: UPDATE 12-2019:
 
 Many users have been having problems using IccTA due to the difficulty of its use.
 That is why an easy procedure has been proposed with up-to-date and pre-built tools to facilitate the use of IccTA.

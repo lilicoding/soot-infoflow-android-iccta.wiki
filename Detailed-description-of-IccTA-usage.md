@@ -1,3 +1,5 @@
+Author: [Jordan Samhi](https://github.com/JordanSamhi)
+
 This description concerns the usage of IccTA with [Dare](https://github.com/dare-android/platform_dalvik/) ([homepage](http://siis.cse.psu.edu/dare/)) and [IC3](https://github.com/siis/ic3) ([homepage](http://siis.cse.psu.edu/ic3/)) with up-to-date and pre-built tools.
 
 # Preparation of the environment
